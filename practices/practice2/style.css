@@ -1,0 +1,138 @@
+:root {
+  --ink: #241c16;
+  --paper: #fffaf3;
+  --muted: #6d6258;
+  --accent: #c4512d;
+  --teal: #1d6a62;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Manrope, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: #143f3c;
+}
+
+.ribbon {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 3;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #fffaf3;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.stage {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 72px 16px 48px;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.blob-a {
+  width: 280px;
+  height: 280px;
+  top: 36px;
+  right: 8%;
+  background: #c4512d;
+}
+
+.blob-b {
+  width: 180px;
+  height: 180px;
+  left: 6%;
+  bottom: 8%;
+  background: #e7b15a;
+}
+
+form {
+  position: relative;
+  z-index: 1;
+  width: 440px;
+  max-width: 100%;
+  margin: 12px auto;
+  padding: 32px 28px 28px;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(8, 18, 16, 0.35);
+}
+
+form::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--teal);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+
+.form-kicker {
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.form-note {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e3d5c3;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+input[type="submit"] {
+  margin-top: 18px;
+  border: 0;
+  background: var(--accent);
+  color: #fff8f3;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid var(--teal);
+  outline-offset: 1px;
+}

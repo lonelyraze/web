@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна №8. Адаптивне портфоліо</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="task-link"><a href="../../labs.html">До лабораторних</a></p>
+  <header>
+    <nav>
+      <button class="nav__button" id="ham" type="button" aria-label="Меню" aria-expanded="false" aria-controls="mynavigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="container">
+        <ul class="navigation" id="mynavigation">
+          <li class="navigation__item"><a class="navigation__link active" href="#top">Home</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="#posts">Blog</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="#works">Work</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="../../about.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="container" id="top">
+    <section class="hero">
+      <div class="hero__container">
+        <div class="hero__text__container">
+          <h1 class="hero__title">Привіт, я Олександр,<br>full-stack розробник</h1>
+          <div class="hero__mobile_image">
+            <svg class="hero__portrait" viewBox="0 0 240 240" role="img" aria-label="Портрет">
+              <rect width="240" height="240" fill="#edf7fa"/>
+              <circle cx="120" cy="268" r="128" fill="#21243d"/>
+              <ellipse cx="120" cy="132" rx="58" ry="66" fill="#f0c2a8"/>
+              <path d="M64 128c6-54 26-80 56-82 32 2 52 28 58 82-10-26-30-38-58-38s-46 12-56 38z" fill="#241c18"/>
+              <path d="M78 122c12-8 22-8 32 0" fill="none" stroke="#241c18" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M130 122c10-8 22-8 32 0" fill="none" stroke="#241c18" stroke-width="3.5" stroke-linecap="round"/>
+              <ellipse cx="100" cy="138" rx="5" ry="6" fill="#2b221c"/>
+              <ellipse cx="144" cy="138" rx="5" ry="6" fill="#2b221c"/>
+              <path d="M108 166c6 6 18 6 24 0" fill="none" stroke="#c56d62" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="hero__desc">Mr Tip. Роблю full-stack, зокрема CRM та інші продуктові системи. Ця головна зібрана за відкритим шаблоном Portfolio UI — Web &amp; Mobile.</p>
+          <p class="hero__cta"><a class="btn btn--primary" href="../../about.html">Про мене</a></p>
+        </div>
+        <div class="hero__image__container">
+          <svg class="hero__portrait" viewBox="0 0 240 240" role="img" aria-label="Портрет">
+            <rect width="240" height="240" fill="#edf7fa"/>
+            <circle cx="120" cy="268" r="128" fill="#21243d"/>
+            <ellipse cx="120" cy="132" rx="58" ry="66" fill="#f0c2a8"/>
+            <path d="M64 128c6-54 26-80 56-82 32 2 52 28 58 82-10-26-30-38-58-38s-46 12-56 38z" fill="#241c18"/>
+            <path d="M78 122c12-8 22-8 32 0" fill="none" stroke="#241c18" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M130 122c10-8 22-8 32 0" fill="none" stroke="#241c18" stroke-width="3.5" stroke-linecap="round"/>
+            <ellipse cx="100" cy="138" rx="5" ry="6" fill="#2b221c"/>
+            <ellipse cx="144" cy="138" rx="5" ry="6" fill="#2b221c"/>
+            <path d="M108 166c6 6 18 6 24 0" fill="none" stroke="#c56d62" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="posts" id="posts">
+    <div class="container">
+      <div class="posts__header">
+        <h3 class="posts__header__title">Останні записи</h3>
+        <a href="#posts">Усі записи</a>
+      </div>
+      <div class="posts__container">
+        <article class="post__card">
+          <h4 class="post__card__title">Як зібрати систему відступів для навчальних сторінок</h4>
+          <div class="post__card__tags"><span>02 груд 2026</span><span>CSS, верстка</span></div>
+          <p>Один крок сітки і одна шкала відступів тримають і планер, і форму, і стрічку карток. Решта — уже характер сторінки, а не хаос полів.</p>
+        </article>
+        <article class="post__card">
+          <h4 class="post__card__title">Пікселі, які тримають іконку рівно</h4>
+          <div class="post__card__tags"><span>08 груд 2026</span><span>Figma, іконки</span></div>
+          <p>Іконка в 24 пікселі прощає жирний штрих і не прощає зміщений центр. Спочатку сітка, потім характер знака.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="works" id="works">
+    <div class="container">
+      <div class="works__header">
+        <h3 class="works__header__title">Обрані роботи</h3>
+        <a href="../../labs.html">Усі роботи</a>
+      </div>
+      <div class="works__container">
+        <article class="work__card">
+          <svg class="work__visual" viewBox="0 0 246 180" role="img" aria-label="Макет стрічки відео">
+            <rect width="246" height="180" fill="#142850"/>
+            <rect x="16" y="16" width="70" height="148" rx="6" fill="#edf7fa"/>
+            <rect x="98" y="16" width="60" height="40" rx="4" fill="#ff6464"/>
+            <rect x="166" y="16" width="64" height="40" rx="4" fill="#00a8cc"/>
+            <rect x="98" y="66" width="132" height="10" rx="2" fill="#fff"/>
+            <rect x="98" y="84" width="90" height="8" rx="2" fill="#8695a4"/>
+            <rect x="98" y="108" width="60" height="36" rx="4" fill="#ff6464"/>
+            <rect x="166" y="108" width="64" height="36" rx="4" fill="#edf7fa"/>
+          </svg>
+          <div>
+            <h4 class="work__card__title"><a href="../../labs/lab3/index.html">Головна YouTube на Flexbox</a></h4>
+            <div class="work__card__tags"><span class="badge">2026</span><span>Макет</span></div>
+            <p>Бічне меню, пошук, чіпси і картки відео зібрані флексами, без сітки. Блок Shorts їде окремим горизонтальним рядом.</p>
+          </div>
+        </article>
+        <article class="work__card">
+          <svg class="work__visual" viewBox="0 0 246 180" role="img" aria-label="Тижневий планер">
+            <rect width="246" height="180" fill="#f4f4f4"/>
+            <rect x="12" y="12" width="222" height="156" fill="#fff" stroke="#9a9a9a"/>
+            <rect x="12" y="12" width="222" height="28" fill="#21243d"/>
+            <rect x="12" y="40" width="58" height="128" fill="#edf7fa"/>
+            <rect x="70" y="40" width="54" height="70" fill="#fff" stroke="#d0d0d0"/>
+            <rect x="124" y="40" width="54" height="70" fill="#fff" stroke="#d0d0d0"/>
+            <rect x="178" y="40" width="56" height="70" fill="#fff" stroke="#d0d0d0"/>
+            <rect x="178" y="110" width="56" height="58" fill="#fff6f6" stroke="#d0d0d0"/>
+          </svg>
+          <div>
+            <h4 class="work__card__title"><a href="../../labs/lab4/index.html">Тижневий планер</a></h4>
+            <div class="work__card__tags"><span class="badge">2026</span><span>Інтерфейс</span></div>
+            <p>Сім днів, список справ і два прапорці тижня. Поля можна редагувати, чекбокси відповідають на клік, розмір сторінки змінює колонки.</p>
+          </div>
+        </article>
+        <article class="work__card">
+          <svg class="work__visual" viewBox="0 0 246 180" role="img" aria-label="Клавіатура">
+            <rect width="246" height="180" fill="#d7dbe3"/>
+            <rect x="18" y="36" width="210" height="112" rx="12" fill="#b7bcc6"/>
+            <g fill="#fff">
+              <rect x="30" y="48" width="18" height="14" rx="2"/>
+              <rect x="52" y="48" width="14" height="14" rx="2"/>
+              <rect x="70" y="48" width="14" height="14" rx="2"/>
+              <rect x="88" y="48" width="14" height="14" rx="2"/>
+              <rect x="30" y="68" width="22" height="16" rx="2"/>
+              <rect x="56" y="68" width="16" height="16" rx="2"/>
+              <rect x="76" y="68" width="16" height="16" rx="2"/>
+              <rect x="96" y="68" width="16" height="16" rx="2"/>
+              <rect x="116" y="68" width="16" height="16" rx="2"/>
+              <rect x="30" y="100" width="70" height="16" rx="2"/>
+              <rect x="168" y="48" width="46" height="64" rx="3"/>
+            </g>
+          </svg>
+          <div>
+            <h4 class="work__card__title"><a href="../../practices/practice4/index.html">Повна клавіатура</a></h4>
+            <div class="work__card__tags"><span class="badge">2026</span><span>Сітка</span></div>
+            <p>Клавіші стоять на одній сітці: основний блок, стрілки і цифрова частина. Наведення, натискання і Caps Lock виглядають по-різному.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="icons__container">
+        <a href="../../about.html" aria-label="Профіль">
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="#21243d" stroke-width="1.4"/><circle cx="12" cy="10" r="3" fill="#21243d"/><path d="M6.5 18c1.4-2.2 3.3-3.2 5.5-3.2s4.1 1 5.5 3.2" fill="none" stroke="#21243d" stroke-width="1.4"/></svg>
+        </a>
+        <a href="../../labs.html" aria-label="Роботи">
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="none" stroke="#21243d" stroke-width="1.4"/><rect x="13" y="3" width="8" height="8" rx="1" fill="none" stroke="#21243d" stroke-width="1.4"/><rect x="3" y="13" width="8" height="8" rx="1" fill="none" stroke="#21243d" stroke-width="1.4"/><rect x="13" y="13" width="8" height="8" rx="1" fill="none" stroke="#21243d" stroke-width="1.4"/></svg>
+        </a>
+        <a href="../../practices.html" aria-label="Практичні">
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M5 19V5h9l5 5v9H5z" fill="none" stroke="#21243d" stroke-width="1.4"/><path d="M14 5v5h5" fill="none" stroke="#21243d" stroke-width="1.4"/></svg>
+        </a>
+        <a href="https://www.figma.com/community/file/882879599442878081/portfolio-ui-web-mobile" aria-label="Шаблон у Figma">
+          <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#21243d" stroke-width="1.4"/><path d="M8 12h8M12 8v8" stroke="#21243d" stroke-width="1.4"/></svg>
+        </a>
+      </div>
+      <p>Copyright ©2026 Олександр (Mr Tip). Макет головної — <a href="https://www.figma.com/community/file/882879599442878081/portfolio-ui-web-mobile">Portfolio UI — Web &amp; Mobile</a>, Tinjo Thomas. Код: <a href="https://github.com/lonelyraze">lonelyraze</a>.</p>
+    </div>
+  </footer>
+  <script src="nav.js"></script>
+</body>
+</html>
+

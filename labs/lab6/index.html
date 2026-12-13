@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна №6. Спрайти</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="top__kicker">Лабораторна робота №6</p>
+      <h1>Галявина після дощу</h1>
+    </div>
+    <div class="top__actions">
+      <button class="top__button" id="toggle" type="button">Зупинити сцену</button>
+      <a href="../../labs.html">До лабораторних</a>
+    </div>
+  </header>
+
+  <section class="scene" id="scene" aria-label="Анімована галявина">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="moon" aria-hidden="true"></div>
+    <div class="clouds clouds--far" aria-hidden="true"></div>
+    <div class="clouds clouds--near" aria-hidden="true"></div>
+    <div class="hill hill--back" aria-hidden="true"></div>
+    <div class="hill hill--front" aria-hidden="true"></div>
+    <div class="firefly firefly--a" aria-hidden="true"></div>
+    <div class="firefly firefly--b" aria-hidden="true"></div>
+    <div class="firefly firefly--c" aria-hidden="true"></div>
+    <div class="actor actor--eevee" role="img" aria-label="Іві"></div>
+    <div class="actor actor--pika" role="img" aria-label="Пікачу"></div>
+    <div class="ball" aria-hidden="true"><span></span></div>
+  </section>
+  <script src="scene.js"></script>
+</body>
+</html>

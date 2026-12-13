@@ -1,0 +1,210 @@
+@import "variables";
+@import "mixins";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: $color-snow;
+  font-family: $font-body;
+  background: $color-night;
+}
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(246, 217, 138, 0.18), transparent 36%),
+    linear-gradient(180deg, $color-night-soft, $color-night 55%);
+  @include flex-center;
+  padding: $space-xl $space-m;
+}
+
+.back {
+  position: absolute;
+  top: $space-m;
+  left: $space-m;
+  z-index: 3;
+  color: $color-gold;
+  font-weight: 700;
+}
+
+.snow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.snow__flake {
+  position: absolute;
+  top: -12px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: $color-snow;
+  opacity: 0.85;
+  @include fall(11s, 0s);
+}
+
+.snow__flake--sm { width: 4px; height: 4px; opacity: 0.7; }
+.snow__flake--lg { width: 12px; height: 12px; opacity: 0.95; }
+
+@for $i from 1 through 28 {
+  .snow__flake:nth-child(#{$i}) {
+    left: percentage(($i * 3.4) / 100);
+    animation-duration: #{7 + ($i % 8)}s;
+    animation-delay: #{-1 * ($i % 11) * 0.6}s;
+  }
+}
+
+.lights {
+  position: absolute;
+  top: 18px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: $space-m;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lights__bulb {
+  width: 14px;
+  height: 18px;
+  border-radius: 8px 8px 10px 10px;
+  background: $color-gold;
+  box-shadow: 0 0 16px $color-gold;
+  animation: blink 1.5s ease-in-out infinite;
+}
+
+.lights__bulb--berry { background: $color-berry; box-shadow: 0 0 16px $color-berry; animation-delay: 0.3s; }
+.lights__bulb--mint { background: $color-mint; box-shadow: 0 0 16px $color-mint; animation-delay: 0.6s; }
+
+.card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 640px;
+  padding: $space-xl $space-l $space-l;
+  border-radius: $radius-card;
+  background: rgba(7, 20, 37, 0.72);
+  border: 1px solid rgba(246, 217, 138, 0.35);
+  box-shadow: $shadow-card;
+  text-align: center;
+}
+
+.card__kicker {
+  margin: 0 0 $space-s;
+  color: $color-gold;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.card__title {
+  margin: 0 0 $space-m;
+  font-family: $font-display;
+  font-size: #{'clamp(2rem, 6vw, 3.3rem)'};
+  line-height: 1.1;
+}
+
+.card__text {
+  margin: 0 auto $space-l;
+  max-width: 38ch;
+  color: rgba(244, 251, 255, 0.86);
+}
+
+.tree {
+  position: relative;
+  width: 140px;
+  height: 160px;
+  margin: 0 auto $space-l;
+}
+
+.tree__layer {
+  position: absolute;
+  left: 50%;
+  border-style: solid;
+  border-color: transparent transparent $color-pine transparent;
+  transform: translateX(-50%);
+}
+
+.tree__layer--top {
+  top: 18px;
+  border-width: 0 34px 48px;
+}
+
+.tree__layer--mid {
+  top: 52px;
+  border-width: 0 48px 58px;
+  border-bottom-color: $color-pine-dark;
+}
+
+.tree__layer--low {
+  top: 92px;
+  border-width: 0 62px 62px;
+}
+
+.tree__trunk {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 16px;
+  height: 22px;
+  background: #7a4b2a;
+  transform: translateX(-50%);
+}
+
+.tree__star {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 16px;
+  height: 16px;
+  background: $color-gold;
+  transform: translateX(-50%) rotate(45deg);
+  box-shadow: 0 0 16px $color-gold;
+}
+
+.wishes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: $space-s;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wishes__item {
+  padding: $space-s $space-m;
+  border-radius: 999px;
+  background: rgba(246, 217, 138, 0.16);
+  color: $color-gold;
+  font-weight: 700;
+}
+
+.wishes__item--mint { background: rgba(183, 228, 199, 0.16); color: $color-mint; }
+.wishes__item--rose { background: rgba(243, 180, 188, 0.16); color: $color-rose; }
+
+@media (max-width: $bp-narrow) {
+  .page { padding: $space-xl $space-s $space-l; }
+  .card { padding: $space-l $space-m $space-m; }
+  .lights { gap: $space-s; }
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}
+
+@keyframes blink {
+  50% { opacity: 0.35; }
+}

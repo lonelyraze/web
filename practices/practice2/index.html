@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична №2. Стилі форми</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="ribbon" href="../../practices.html">До практичних</a>
+  <main class="stage">
+    <div class="blob blob-a" aria-hidden="true"></div>
+    <div class="blob blob-b" aria-hidden="true"></div>
+
+    <form action="https://webhook.site/7e526b50-b8c6-47f5-924a-fc2e24a32e70" method="post">
+      <p class="form-kicker">Практична робота №2</p>
+      <h1>Реєстрація</h1>
+      <p class="form-note">Та сама форма, що в лабораторній №1. Тут задані фон, ширина, внутрішні відступи, радіус, тінь і позиціювання.</p>
+
+      <label for="first-name">Ім’я</label>
+      <input type="text" id="first-name" name="first_name" required autocomplete="given-name">
+
+      <label for="last-name">Прізвище</label>
+      <input type="text" id="last-name" name="last_name" required autocomplete="family-name">
+
+      <label for="email">Електронна пошта</label>
+      <input type="email" id="email" name="email" required autocomplete="email">
+
+      <label for="password">Пароль</label>
+      <input type="password" id="password" name="password" required autocomplete="new-password">
+
+      <label for="password-confirm">Підтвердження пароля</label>
+      <input type="password" id="password-confirm" name="password_confirm" required autocomplete="new-password">
+
+      <label for="birthdate">Дата народження</label>
+      <input type="date" id="birthdate" name="birthdate">
+
+      <label for="phone">Телефон</label>
+      <input type="tel" id="phone" name="phone" autocomplete="tel">
+
+      <label for="gender">Стать</label>
+      <select id="gender" name="gender">
+        <option value="">Не вказано</option>
+        <option value="female">Жіноча</option>
+        <option value="male">Чоловіча</option>
+        <option value="other">Інша</option>
+      </select>
+
+      <input type="submit" name="submit" value="Зареєструватися">
+    </form>
+  </main>
+</body>
+</html>

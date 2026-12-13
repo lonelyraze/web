@@ -1,0 +1,249 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #101828;
+  color: #f7fbff;
+  font-family: Manrope, "Segoe UI", sans-serif;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: end;
+  padding: 18px 22px 12px;
+}
+
+.top__kicker {
+  margin: 0 0 4px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #f6d98a;
+}
+
+h1 {
+  margin: 0;
+  font-family: Unbounded, Manrope, sans-serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.top__actions {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.top a { color: #f6d98a; }
+
+.top__button {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: #f6d98a;
+  color: #102033;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.scene {
+  position: relative;
+  height: min(72vh, 640px);
+  margin: 0 16px 20px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: linear-gradient(#1a2768, #d97878 56%, #f3d7a1 74%, #68b56a 74%, #2f7a46);
+  background-size: 100% 180%;
+  animation: dusk 18s ease-in-out infinite alternate;
+}
+
+.scene.is-paused,
+.scene.is-paused * {
+  animation-play-state: paused !important;
+}
+
+.stars {
+  position: absolute;
+  left: 12%;
+  top: 12%;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    40px 20px #fff, 90px 8px #fff, 150px 36px #fff,
+    220px 12px #fff, 300px 28px #fff, 380px 6px #fff,
+    460px 24px #fff, 540px 14px #fff, 40px 70px #fff,
+    180px 64px #fff, 320px 72px #fff;
+  animation: twinkle 2.8s ease-in-out infinite;
+}
+
+.moon {
+  position: absolute;
+  top: 46px;
+  right: 11%;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff, #f4e2a8 62%, #e7c56a);
+  box-shadow: 0 0 40px rgba(244, 226, 168, 0.8);
+  animation: floaty 7s ease-in-out infinite;
+}
+
+.clouds {
+  position: absolute;
+  left: 0;
+  width: 200%;
+  height: 80px;
+  background-image: radial-gradient(closest-side, rgba(255, 255, 255, 0.82), transparent 70%);
+  background-repeat: repeat-x;
+  animation: drift 32s linear infinite;
+}
+
+.clouds--far {
+  top: 70px;
+  background-size: 240px 70px;
+  opacity: 0.55;
+  animation-duration: 46s;
+}
+
+.clouds--near {
+  top: 120px;
+  background-size: 180px 64px;
+  animation-duration: 28s;
+}
+
+.hill {
+  position: absolute;
+  left: -8%;
+  right: -8%;
+  border-radius: 50% 50% 0 0;
+}
+
+.hill--back {
+  bottom: 70px;
+  height: 150px;
+  background: #3e8f55;
+}
+
+.hill--front {
+  bottom: -16px;
+  height: 120px;
+  background: #2c6e40;
+  animation: sway 8s ease-in-out infinite;
+}
+
+.firefly {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f6f1a8;
+  box-shadow: 0 0 12px #f6f1a8;
+  animation: blink 2.4s ease-in-out infinite;
+}
+
+.firefly--a { left: 18%; bottom: 34%; }
+.firefly--b { left: 62%; bottom: 42%; animation-delay: 0.8s; }
+.firefly--c { left: 78%; bottom: 28%; animation-delay: 1.3s; }
+
+.actor {
+  position: absolute;
+  bottom: 46px;
+  left: 0;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.actor--pika {
+  width: 200px;
+  height: 184px;
+  background: url("assets/pikachu-sheet.png") 0 0 / 11600px 184px no-repeat;
+  animation: march 12s linear infinite, pika-frames 1.74s steps(58) infinite;
+  z-index: 3;
+}
+
+.actor--eevee {
+  width: 184px;
+  height: 188px;
+  bottom: 78px;
+  background: url("assets/eevee-sheet.png") 0 0 / 12328px 188px no-repeat;
+  animation: march 18s linear infinite reverse, eevee-frames 2s steps(67) infinite;
+  z-index: 2;
+}
+
+.ball {
+  position: absolute;
+  left: 14%;
+  bottom: 58px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(#e23b3b 0 48%, #1d1d1d 48% 54%, #f4f4f4 54%);
+  box-shadow: inset -6px -4px 0 rgba(0, 0, 0, 0.15), 0 8px 0 rgba(0, 0, 0, 0.12);
+  animation: bounce 1.6s ease-in-out infinite;
+  z-index: 2;
+}
+
+.ball span {
+  position: absolute;
+  left: 11px;
+  top: 11px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #1d1d1d;
+}
+
+@keyframes dusk {
+  to { background-position: 0 100%; }
+}
+
+@keyframes drift {
+  to { transform: translateX(-50%); }
+}
+
+@keyframes floaty {
+  50% { transform: translateY(10px); }
+}
+
+@keyframes twinkle {
+  50% { opacity: 0.35; }
+}
+
+@keyframes sway {
+  50% { transform: translateY(6px); }
+}
+
+@keyframes blink {
+  50% { opacity: 0.2; transform: translateY(-8px); }
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-16px); }
+}
+
+@keyframes march {
+  from { transform: translateX(-20vw); }
+  to { transform: translateX(92vw); }
+}
+
+@keyframes pika-frames {
+  to { background-position: -11600px 0; }
+}
+
+@keyframes eevee-frames {
+  to { background-position: -12328px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene,
+  .scene * {
+    animation-play-state: paused !important;
+  }
+}

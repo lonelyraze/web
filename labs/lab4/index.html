@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна №4. Тижневий планер</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p class="task">
+    <span>Лабораторна робота №4 · планер на CSS Grid</span>
+    <a href="../../labs.html">До лабораторних</a>
+  </p>
+
+  <section class="sheet" aria-label="Тижневий планер">
+    <header class="head">
+      <h1>WEEKLY PLAN</h1>
+      <label class="field">WEEK OF
+        <input type="text" name="week-of" aria-label="Тиждень">
+      </label>
+      <label class="field">HEALTHY HABIT
+        <input type="text" name="habit" aria-label="Корисна звичка">
+      </label>
+      <div class="flags">
+        <label>ROCKED IT <input type="checkbox" name="rocked"></label>
+        <label>ROOM FOR IMPROVEMENT <input type="checkbox" name="improve"></label>
+      </div>
+    </header>
+
+    <aside class="todo">
+      <h2>TO DO</h2>
+      <section>
+        <h3>TOP 3 GOALS</h3>
+        <div class="stack">
+          <label class="line"><input type="checkbox" aria-label="Ціль 1"><input type="text" aria-label="Текст цілі 1"></label>
+          <label class="line"><input type="checkbox" aria-label="Ціль 2"><input type="text" aria-label="Текст цілі 2"></label>
+          <label class="line"><input type="checkbox" aria-label="Ціль 3"><input type="text" aria-label="Текст цілі 3"></label>
+        </div>
+      </section>
+      <section>
+        <h3>EVERYTHING ELSE</h3>
+        <div class="stack">
+          <label class="line"><input type="checkbox" aria-label="Справа 1"><input type="text" aria-label="Текст справи 1"></label>
+          <label class="line"><input type="checkbox" aria-label="Справа 2"><input type="text" aria-label="Текст справи 2"></label>
+          <label class="line"><input type="checkbox" aria-label="Справа 3"><input type="text" aria-label="Текст справи 3"></label>
+          <label class="line"><input type="checkbox" aria-label="Справа 4"><input type="text" aria-label="Текст справи 4"></label>
+          <label class="line"><input type="checkbox" aria-label="Справа 5"><input type="text" aria-label="Текст справи 5"></label>
+          <label class="line"><input type="checkbox" aria-label="Справа 6"><input type="text" aria-label="Текст справи 6"></label>
+          <label class="line"><input type="checkbox" aria-label="Справа 7"><input type="text" aria-label="Текст справи 7"></label>
+          <label class="line"><input type="checkbox" aria-label="Справа 8"><input type="text" aria-label="Текст справи 8"></label>
+        </div>
+      </section>
+      <section>
+        <h3>NEXT WEEK</h3>
+        <div class="stack">
+          <label class="line"><input type="checkbox" aria-label="Наступний тиждень 1"><input type="text" aria-label="Нотатка на наступний тиждень 1"></label>
+          <label class="line"><input type="checkbox" aria-label="Наступний тиждень 2"><input type="text" aria-label="Нотатка на наступний тиждень 2"></label>
+          <label class="line"><input type="checkbox" aria-label="Наступний тиждень 3"><input type="text" aria-label="Нотатка на наступний тиждень 3"></label>
+        </div>
+      </section>
+    </aside>
+
+    <section class="day day--mon">
+      <header><h2>MONDAY</h2><input type="checkbox" aria-label="Понеділок виконано"></header>
+      <textarea aria-label="Нотатки на понеділок"></textarea>
+    </section>
+    <section class="day day--tue">
+      <header><h2>TUESDAY</h2><input type="checkbox" aria-label="Вівторок виконано"></header>
+      <textarea aria-label="Нотатки на вівторок"></textarea>
+    </section>
+    <section class="day day--wed">
+      <header><h2>WEDNESDAY</h2><input type="checkbox" aria-label="Середа виконано"></header>
+      <textarea aria-label="Нотатки на середу"></textarea>
+    </section>
+    <section class="day day--thu">
+      <header><h2>THURSDAY</h2><input type="checkbox" aria-label="Четвер виконано"></header>
+      <textarea aria-label="Нотатки на четвер"></textarea>
+    </section>
+    <section class="day day--fri">
+      <header><h2>FRIDAY</h2><input type="checkbox" aria-label="П'ятниця виконано"></header>
+      <textarea aria-label="Нотатки на п'ятницю"></textarea>
+    </section>
+    <section class="day day--sat">
+      <header><h2>SATURDAY</h2><input type="checkbox" aria-label="Субота виконано"></header>
+      <textarea aria-label="Нотатки на суботу"></textarea>
+    </section>
+    <section class="day day--sun">
+      <header><h2>SUNDAY</h2><input type="checkbox" aria-label="Неділя виконано"></header>
+      <textarea aria-label="Нотатки на неділю"></textarea>
+    </section>
+  </section>
+</body>
+</html>

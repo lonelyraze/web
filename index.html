@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Особистий веб-сайт Олександра</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,680&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Mr Tip</a>
+    <nav class="site-nav" aria-label="Головне меню">
+      <ul>
+        <li><a class="is-active" href="index.html">Головна</a></li>
+        <li><a href="about.html">Про мене</a></li>
+        <li><a href="practices.html">Практичні роботи</a></li>
+        <li><a href="labs.html">Лабораторні заняття</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Навчальний сайт</p>
+        <h1>Особистий веб-сайт Олександра</h1>
+        <p class="lead">Mr Tip, full-stack. Тут зібрані практичні та лабораторні з HTML і CSS, а поруч — посилання на GitHub, де живуть CRM та інші проєкти.</p>
+        <div class="hero-actions">
+          <a class="btn" href="practices.html">Практичні роботи</a>
+          <a class="btn btn-ghost" href="labs.html">Лабораторні заняття</a>
+        </div>
+      </div>
+      <figure class="portrait-card">
+        <img src="images/portrait.svg" width="240" height="240" alt="Ілюстрований портрет Олександра">
+        <figcaption>Mr Tip · full-stack</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-head">
+        <div>
+          <h2 id="about-title">Про мене</h2>
+          <p class="muted">Коротко про те, хто веде цей сайт і як зі мною зв’язатися.</p>
+        </div>
+        <a href="about.html">Повна сторінка</a>
+      </div>
+      <p>Мене звати Олександр, у роботі я Mr Tip. Роблю full-stack: CRM, боти й окремі сервіси. Публічних репозиторіїв під них немає — <a href="about.html#projects">список із 22 запущених проєктів</a> зібраний на сторінці про мене.</p>
+    </section>
+
+    <section class="section" aria-labelledby="practice-title">
+      <div class="section-head">
+        <div>
+          <h2 id="practice-title">Практичні роботи</h2>
+          <p class="muted">Чотири роботи: розклад, стилі форми, стрічка YouTube і клавіатура.</p>
+        </div>
+        <a href="practices.html">Усі практичні</a>
+      </div>
+      <div class="cards">
+        <a class="card" href="practices/practice1/index.html">
+          <span>Практика 1</span>
+          <h3>Розклад на місяць</h3>
+          <p>Таблиця занять на грудень 2026 з парами, видом заняття й аудиторією.</p>
+        </a>
+        <a class="card" href="practices/practice2/index.html">
+          <span>Практика 2</span>
+          <h3>Стилі форми</h3>
+          <p>Фон, відступи, радіус, тінь і позиціювання для форми з лабораторної 1.</p>
+        </a>
+        <a class="card" href="practices/practice3/index.html">
+          <span>Практика 3</span>
+          <h3>YouTube на Flexbox</h3>
+          <p>Шапка, бічна колонка, чіпси, картки відео й Shorts.</p>
+        </a>
+        <a class="card" href="practices/practice4/index.html">
+          <span>Практика 4</span>
+          <h3>Клавіатура на Grid</h3>
+          <p>Повна клавіатура AZERTY: тіні клавіш і різні стани.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="labs-title">
+      <div class="section-head">
+        <div>
+          <h2 id="labs-title">Лабораторні заняття</h2>
+          <p class="muted">Вісім лабораторних — від форми до мобільної версії портфоліо.</p>
+        </div>
+        <a href="labs.html">Усі лабораторні</a>
+      </div>
+      <div class="cards">
+        <a class="card" href="labs/lab1/index.html">
+          <span>Лабораторна 1</span>
+          <h3>Форма реєстрації</h3>
+          <p>Ім’я, пошта, пароль і додаткові поля з відправкою на webhook.site.</p>
+        </a>
+        <a class="card" href="labs/lab2/lab2.html">
+          <span>Лабораторна 2</span>
+          <h3>Селектори CSS</h3>
+          <p>Шістнадцять правил у зовнішньому файлі, HTML заготовки не змінювався.</p>
+        </a>
+        <a class="card" href="labs/lab3/index.html">
+          <span>Лабораторна 3</span>
+          <h3>YouTube на Flexbox</h3>
+          <p>Шапка, бічне меню, чіпси, картки відео і блок Shorts.</p>
+        </a>
+        <a class="card" href="labs/lab4/index.html">
+          <span>Лабораторна 4</span>
+          <h3>Тижневий планер</h3>
+          <p>Сітка тижня з клікабельними чекбоксами і полями для нотаток.</p>
+        </a>
+        <a class="card" href="labs/lab5/index.html">
+          <span>Лабораторна 5</span>
+          <h3>Портфоліо</h3>
+          <p>Головна сторінка за шаблоном Portfolio UI — Web &amp; Mobile.</p>
+        </a>
+        <a class="card" href="labs/lab6/index.html">
+          <span>Лабораторна 6</span>
+          <h3>Спрайт і фон</h3>
+          <p>Пікачу й Іві з покадрового аркуша, хмари і небо на keyframes.</p>
+        </a>
+        <a class="card" href="labs/lab7/index.html">
+          <span>Лабораторна 7</span>
+          <h3>Новорічна листівка</h3>
+          <p>Окремий мінісайт на BEM. Кольори й відступи зібрані змінними SCSS.</p>
+        </a>
+        <a class="card" href="labs/lab8/index.html">
+          <span>Лабораторна 8</span>
+          <h3>Мобільна версія</h3>
+          <p>Та сама головна, зібрана під вузький екран.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Олександр · Mr Tip · навчальний рік 2026–2027</p>
+      <ul>
+        <li><a href="https://github.com/lonelyraze">GitHub</a></li>
+        <li><a href="labs/lab1/index.html">Форма зв’язку</a></li>
+        <li><a href="about.html">Про мене</a></li>
+        <li><a href="labs.html">Лабораторні</a></li>
+      </ul>
+      <p>Публічний профіль: <a href="https://github.com/lonelyraze">github.com/lonelyraze</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

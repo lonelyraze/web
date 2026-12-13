@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна №1. Форма реєстрації</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p><a href="../../labs.html">Список лабораторних занять</a></p>
+  <h1>Реєстрація</h1>
+  <p>Стилі цієї форми зібрані в <a href="../../practices/practice2/index.html">практичній роботі №2</a>.</p>
+
+  <form action="https://webhook.site/7e526b50-b8c6-47f5-924a-fc2e24a32e70" method="post">
+    <p>
+      <label for="first-name">Ім’я</label>
+      <input type="text" id="first-name" name="first_name" required autocomplete="given-name">
+    </p>
+    <p>
+      <label for="last-name">Прізвище</label>
+      <input type="text" id="last-name" name="last_name" required autocomplete="family-name">
+    </p>
+    <p>
+      <label for="email">Електронна пошта</label>
+      <input type="email" id="email" name="email" required autocomplete="email">
+    </p>
+    <p>
+      <label for="password">Пароль</label>
+      <input type="password" id="password" name="password" required autocomplete="new-password">
+    </p>
+    <p>
+      <label for="password-confirm">Підтвердження пароля</label>
+      <input type="password" id="password-confirm" name="password_confirm" required autocomplete="new-password">
+    </p>
+    <p>
+      <label for="birthdate">Дата народження</label>
+      <input type="date" id="birthdate" name="birthdate">
+    </p>
+    <p>
+      <label for="phone">Телефон</label>
+      <input type="tel" id="phone" name="phone" autocomplete="tel">
+    </p>
+    <p>
+      <label for="gender">Стать</label>
+      <select id="gender" name="gender">
+        <option value="">Не вказано</option>
+        <option value="female">Жіноча</option>
+        <option value="male">Чоловіча</option>
+        <option value="other">Інша</option>
+      </select>
+    </p>
+    <p>
+      <input type="submit" name="submit" value="Зареєструватися">
+    </p>
+  </form>
+</body>
+</html>

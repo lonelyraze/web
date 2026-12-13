@@ -1,0 +1,14 @@
+body {
+  margin: 24px;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.4;
+}
+
+label {
+  display: block;
+}
+
+input,
+select {
+  margin-top: 4px;
+}

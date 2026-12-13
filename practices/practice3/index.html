@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична №3. YouTube на Flexbox</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="course-bar">
+    <span>Практична робота №3 · структура головної YouTube на Flexbox</span>
+    <a href="../../practices.html">До практичних</a>
+  </div>
+
+  <div class="app">
+    <aside class="side">
+      <div class="side__top">
+        <button class="icon-btn" type="button" aria-label="Меню">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4h16M2 10h16M2 16h16" stroke="#0f0f0f" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <a class="logo" href="#">
+          <span class="logo__mark" aria-hidden="true"></span>
+          YouTube
+          <sup>UA</sup>
+        </a>
+      </div>
+
+      <nav class="block" aria-label="Основне">
+        <a class="item item--active" href="#feed"><span class="dot" style="background:#0f0f0f">⌂</span>Головна</a>
+        <a class="item" href="#shorts"><span class="dot" style="background:#ff2d2d">▶</span>YouTube Shorts</a>
+        <a class="item" href="#"><span class="dot" style="background:#606060">☰</span>Підписки</a>
+        <a class="item" href="#"><span class="dot" style="background:#1d6a62">♪</span>YouTube Music</a>
+      </nav>
+
+      <section class="block">
+        <h2>Ви</h2>
+        <a class="item" href="#">Ваш канал</a>
+        <a class="item" href="#">Історія</a>
+        <a class="item" href="#">Ваші відео</a>
+        <a class="item" href="#">Переглянути пізніше</a>
+        <a class="item" href="#">Завантаження</a>
+        <a class="item" href="#">Показати більше</a>
+      </section>
+
+      <section class="block">
+        <h2>Підписки</h2>
+        <a class="item" href="#"><span class="dot" style="background:#c4512d">П</span>Поле нотаток</a>
+        <a class="item" href="#"><span class="dot" style="background:#2457c5">Н</span>Нічний монтаж</a>
+        <a class="item" href="#"><span class="dot" style="background:#7a3ea1">С</span>Сітка і край</a>
+        <a class="item" href="#"><span class="dot" style="background:#1d6a62">А</span>Ательє ліній</a>
+        <a class="item" href="#"><span class="dot" style="background:#b8860b">Т</span>Тихий подкаст</a>
+        <a class="item" href="#"><span class="dot" style="background:#333">К</span>Кава і код</a>
+        <a class="item" href="#">Показати ще</a>
+      </section>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <form class="search" action="#" role="search" onsubmit="return false">
+          <input type="search" placeholder="Пошук" aria-label="Пошук">
+          <button type="submit" aria-label="Шукати">⌕</button>
+        </form>
+        <button class="icon-btn" type="button" aria-label="Голосовий пошук">🎙</button>
+        <div class="tools">
+          <button class="icon-btn" type="button" aria-label="Створити">＋</button>
+          <button class="icon-btn" type="button" aria-label="Сповіщення">🔔</button>
+          <span class="avatar" aria-hidden="true">О</span>
+        </div>
+      </header>
+
+      <div class="chip-row" aria-label="Категорії">
+        <button class="chip chip--on" type="button">Усі</button>
+        <button class="chip" type="button">Ігри</button>
+        <button class="chip" type="button">Музика</button>
+        <button class="chip" type="button">Прямі трансляції</button>
+        <button class="chip" type="button">Новини</button>
+        <button class="chip" type="button">Пригодницькі бойовики</button>
+        <button class="chip" type="button">Образотворче мистецтво</button>
+        <button class="chip" type="button">Мультфільми</button>
+        <button class="chip" type="button">Нещодавні завантаження</button>
+        <button class="chip" type="button">Ви дивилися</button>
+      </div>
+
+      <main>
+        <section class="feed" id="feed" aria-label="Рекомендації">
+          <article class="card">
+            <a class="thumb" style="--hue: 210" href="#"><span class="thumb__time">18:42</span></a>
+            <div class="meta">
+              <span class="avatar">С</span>
+              <div>
+                <h3>Як зібрати перший макет за один вечір</h3>
+                <p>Студія Поле</p>
+                <p>78 тис. переглядів • 1 місяць тому</p>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <a class="thumb" style="--hue: 28" href="#"><span class="thumb__time">32:08</span></a>
+            <div class="meta">
+              <span class="avatar" style="background:#2457c5">С</span>
+              <div>
+                <h3>Flexbox, який тримає шапку і стрічку карток</h3>
+                <p>Сітка і край</p>
+                <p>70 тис. переглядів • 4 місяці тому</p>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <a class="thumb" style="--hue: 350" href="#"><span class="thumb__time">26:47</span></a>
+            <div class="meta">
+              <span class="avatar" style="background:#8a3048">Р</span>
+              <div>
+                <h3>Що лишається після першого прототипу</h3>
+                <p>RTV Нотатки</p>
+                <p>276 тис. переглядів • 11 місяців тому</p>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <a class="thumb" style="--hue: 48" href="#"><span class="thumb__time">24:46</span></a>
+            <div class="meta">
+              <span class="avatar" style="background:#b8860b">P</span>
+              <div>
+                <h3>How to finish a layout when the day is loud</h3>
+                <p>Pencil Atelier</p>
+                <p>1,2 млн переглядів • 3 роки тому</p>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <a class="thumb" style="--hue: 200" href="#"><span class="thumb__time">14:05</span></a>
+            <div class="meta">
+              <span class="avatar" style="background:#333">Н</span>
+              <div>
+                <h3>Як читати відступи просто зі скріна</h3>
+                <p>Нічний монтаж</p>
+                <p>91 тис. переглядів • 2 тижні тому</p>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <a class="thumb" style="--hue: 265" href="#"><span class="thumb__time">30:18</span></a>
+            <div class="meta">
+              <span class="avatar" style="background:#7a3ea1">H</span>
+              <div>
+                <h3>Нео-бруталізм без крику на всю сторінку</h3>
+                <p>Hello Grid</p>
+                <p>242 тис. переглядів • 3 тижні тому</p>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <a class="thumb" style="--hue: 0" href="#"><span class="thumb__time">23:01</span></a>
+            <div class="meta">
+              <span class="avatar" style="background:#9a3412">Т</span>
+              <div>
+                <h3>Три спокійні правила для великого заголовка</h3>
+                <p>Тихий подкаст</p>
+                <p>434 тис. переглядів • 5 років тому</p>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <a class="thumb" style="--hue: 20" href="#"><span class="thumb__time">22:19</span></a>
+            <div class="meta">
+              <span class="avatar" style="background:#1d6a62">А</span>
+              <div>
+                <h3>Секрет рівної лінії в портреті олівцем</h3>
+                <p>Ательє ліній</p>
+                <p>1,3 млн переглядів • 3 місяці тому</p>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="shorts" id="shorts">
+          <div class="shorts__head">
+            <h2><span class="logo__mark" aria-hidden="true"></span> YouTube Shorts</h2>
+            <button class="icon-btn" type="button" aria-label="Закрити блок">✕</button>
+          </div>
+          <div class="shorts__row">
+            <article class="short"><div class="short__face" style="--hue: 12"></div><p>Ранок, коли сітка зійшлася</p></article>
+            <article class="short"><div class="short__face" style="--hue: 200"></div><p>Один відступ, який все ламав</p></article>
+            <article class="short"><div class="short__face" style="--hue: 140"></div><p>Тінь клавіші за десять секунд</p></article>
+            <article class="short"><div class="short__face" style="--hue: 280"></div><p>Як назвати блок по BEM</p></article>
+            <article class="short"><div class="short__face" style="--hue: 40"></div><p>Палітра без випадкового фіолетового</p></article>
+            <article class="short"><div class="short__face" style="--hue: 190"></div><p>Короткий жест для меню</p></article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
